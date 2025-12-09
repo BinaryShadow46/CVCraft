@@ -1,0 +1,47 @@
+{
+    "name": "ProResume Builder",
+    "short_name": "ResumeBuilder",
+    "description": "Professional Resume Builder PWA - Create, edit, and download resumes offline",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#2563eb",
+    "theme_color": "#2563eb",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "https://img.icons8.com/color/96/000000/resume.png",
+            "sizes": "96x96",
+            "type": "image/png"
+        },
+        {
+            "src": "https://img.icons8.com/color/144/000000/resume.png",
+            "sizes": "144x144",
+            "type": "image/png"
+        },
+        {
+            "src": "https://img.icons8.com/color/192/000000/resume.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://img.icons8.com/color/512/000000/resume.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "categories": ["productivity", "business", "utilities"],
+    "shortcuts": [
+        {
+            "name": "New Resume",
+            "short_name": "New",
+            "description": "Create a new resume",
+            "url": "./?new=true"
+        },
+        {
+            "name": "My Resumes",
+            "short_name": "Resumes",
+            "description": "View saved resumes",
+            "url": "./?saved=true"
+        }
+    ]
+}
